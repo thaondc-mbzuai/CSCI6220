@@ -44,7 +44,7 @@ The survey compares the branches on theoretical guarantees, compute and memory c
 
 **Bottom line:** Randomness in deep learning is better understood as a few classical primitives (sampling, projection, random features, amplification and unpredictability) used at four points in the pipeline than as a collection of unrelated tricks.
 
-## Publications in Figure 1
+## Publications in the taxonomy
 
 | # | BibTeX key | Publication | Venue / year | Link |
 |---|---|---|---|---|
